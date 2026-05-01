@@ -1,0 +1,17 @@
+all:
+  children:
+    web_servers:
+      hosts:
+        web1:
+          ansible_host: 18.170.68.199
+          ansible_user: ubuntu
+          ansible_ssh_private_key_file: /home/vagrant/ansible-project/web-server.pem
+          ansible_python_interpreter: /usr/bin/python3
+    db_servers:
+      hosts:
+        db1:
+          ansible_host: 18.132.200.237
+          ansible_user: ubuntu
+          ansible_ssh_private_key_file: /home/vagrant/ansible-project/Database-Server.pem
+          ansible_python_interpreter: /usr/bin/python3
+
